@@ -223,12 +223,12 @@ const steps=[
 document.getElementById("steps").innerHTML=steps.map((s,i)=>`<div class="step"><span class="n">${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
 
 const ceos=[
- ["Oil Bob","Fossil fuels","Take 1 Barrel of Oil from the supply."],
- ["Windy Wendy","Renewable energy","Take 1 Cube of Energy from the supply."],
- ["Tipster Tina","Market","Peek at the top Market card, then play it or send it to the bottom."],
- ["Influencer Bill","Influence","Draw 1 Influence card."],
- ["Lucky Larry","Luck","Take 5 Capital from the bank."],
- ["Captain Cal","Shipping","Place a Ship on a new region for free and open a remote headquarters."]];
+ ["The Oil Baron","Fossil fuels","Take 1 Barrel of Oil from the supply."],
+ ["The Climate Mogul","Renewable energy","Take 1 Cube of Energy from the supply."],
+ ["The Market Insider","Market","Peek at the top Market card, then play it or send it to the bottom."],
+ ["The Power Broker","Influence","Draw 1 Influence card."],
+ ["The High Roller","Luck","Take 5 Capital from the bank."],
+ ["The Shipping Magnate","Shipping","Place a Ship on a new region for free and open a remote headquarters."]];
 document.getElementById("ceogrid").innerHTML=ceos.map(c=>`<div class="ceo"><h3>${c[0]}</h3><div class="t">${c[1]}</div><p>${c[2]}</p></div>`).join("");
 
 const ok=e=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
